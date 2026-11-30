@@ -24,5 +24,5 @@
 
 $string['invalidisbn'] = 'Introduce un ISBN-10 o ISBN-13 válido.';
 $string['isbn'] = 'ISBN';
-$string['pluginname'] = 'Identificadores bibliográficos para Enlace avanzado';
+$string['pluginname'] = 'Identificadores bibliográficos';
 $string['privacy:metadata'] = 'Esta extensión no almacena datos personales.';

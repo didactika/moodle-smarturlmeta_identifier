@@ -1,4 +1,6 @@
-# Smart URL · Bibliographic identifiers
+# Bibliographic identifiers
+
+A metadata type of [Smart URL](https://github.com/didactika/moodle-mod_smarturl).
 
 Adds an ISBN field type to the Smart URL catalogue. ISBN-10 and ISBN-13 values are checked and saved in their canonical form.
 
