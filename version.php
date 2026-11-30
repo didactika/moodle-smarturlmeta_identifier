@@ -25,7 +25,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'smarturlmeta_identifier';
-$plugin->version = 2026112700;
+$plugin->version = 2026112701;
 $plugin->requires = 2026100500;
 $plugin->maturity = MATURITY_STABLE;
 $plugin->supported = [503, 503];
