@@ -7,7 +7,7 @@
 *Adds an ISBN field type to Smart URL, so the ISBN of a book is checked before it is saved*
 
 [![Release](https://img.shields.io/github/v/release/didactika/moodle-smarturlmeta_identifier?filter=v*-m405&style=flat-square)](https://github.com/didactika/moodle-smarturlmeta_identifier/releases)
-[![Moodle](https://img.shields.io/badge/Moodle-4.5-f98012?style=flat-square&logo=moodle&logoColor=white)](https://moodle.org)
+[![Moodle](https://img.shields.io/badge/Moodle-4.5_to_5.2-f98012?style=flat-square&logo=moodle&logoColor=white)](https://moodle.org)
 [![PHP](https://img.shields.io/badge/PHP-8.1+-777bb4?style=flat-square&logo=php&logoColor=white)](https://www.php.net)
 [![License](https://img.shields.io/badge/License-GPL_v3-blue?style=flat-square)](LICENSE)
 
@@ -25,9 +25,9 @@ Bibliographic identifiers (**smarturlmeta_identifier**) is a metadata type exten
 
 ## Installation
 
-**Requirements:** Moodle 4.5 and PHP 8.1 or newer, with [Smart URL](https://github.com/didactika/moodle-mod_smarturl) `1.0.0-m405` or later installed first. Moodle 5.3 has a line of its own (`main`) with the same features.
+**Requirements:** Moodle 4.5 to 5.2 and PHP 8.1 or newer, with [Smart URL](https://github.com/didactika/moodle-mod_smarturl) `1.0.0-m405` or later installed first. Moodle 5.3 has a line of its own (`main`) with the same features.
 
-**From a release:** download the release ZIP of this line (`-m405`), open **Site administration → Plugins → Install plugins**, upload the package and follow the prompts. Moodle places it in `mod/smarturl/metadata/type/identifier`.
+**From a release:** download the release ZIP of this line (`-m405`), open **Site administration → Plugins → Install plugins**, upload the package and follow the prompts. Moodle places it in `mod/smarturl/metadata/type/identifier`, or `public/mod/smarturl/metadata/type/identifier` from Moodle 5.1 on.
 
 **From Git:**
 
@@ -37,6 +37,8 @@ git clone --branch MOODLE_405_STABLE https://github.com/didactika/moodle-smartur
 php admin/cli/upgrade.php --non-interactive
 ```
 
+On Moodle 5.1 and 5.2 clone it into `public/mod/smarturl/metadata/type/identifier`.
+
 The extension is enabled once installed, and has no settings. **Site administration → Plugins → Activity modules → Smart URL → Extensions** enables or disables it.
 
 ### Branches and releases
@@ -44,7 +46,7 @@ The extension is enabled once installed, and has no settings. **Site administrat
 | Branch | Moodle | Directory | Release |
 |--------|--------|-----------|---------|
 | `main` | 5.3 | `public/mod/smarturl/metadata/type/identifier` | `X.Y.Z-m503` |
-| `MOODLE_405_STABLE` | 4.5 | `mod/smarturl/metadata/type/identifier` | `X.Y.Z-m405` |
+| `MOODLE_405_STABLE` | 4.5 to 5.2 | `mod/smarturl/metadata/type/identifier`, under `public/` from 5.1 | `X.Y.Z-m405` |
 
 A release is named after the delivery and the lowest Moodle version of the line, like the releases of Smart URL: install the one that matches your Moodle and your Smart URL. The release ZIP carries the English strings only; the other languages come from the Moodle language packs.
 
@@ -77,7 +79,7 @@ Pull requests to `main` and `MOODLE_*_STABLE` run `moodle-plugin-ci` against eve
 
 | Problem | Check |
 |---|---|
-| *ISBN* is not offered as a **Field type** | The extension is disabled under **Extensions**, or it is not installed in `mod/smarturl/metadata/type/identifier`. |
+| *ISBN* is not offered as a **Field type** | The extension is disabled under **Extensions**, or it is not installed in `mod/smarturl/metadata/type/identifier` (`public/mod/smarturl/metadata/type/identifier` from Moodle 5.1). |
 | An ISBN that looks right is refused | Its check digit does not match, usually because of a mistyped digit. Only ISBN-10 and ISBN-13 starting with 978 or 979 are taken; an ISSN or another identifier is not. |
 | ISBN fields take any value | The extension is disabled: without it, Smart URL keeps the values of those fields as plain text. Enable it again under **Extensions**. |
 
