@@ -25,7 +25,7 @@ Bibliographic identifiers (**smarturlmeta_identifier**) is a metadata type exten
 
 ## Installation
 
-**Requirements:** Moodle 5.3 and PHP 8.3 or newer, with [Smart URL](https://github.com/didactika/moodle-mod_smarturl) `1.0.0-m503` or later installed first. Moodle 4.5 has a line of its own (`MOODLE_405_STABLE`) with the same features.
+**Requirements:** Moodle 5.3 and PHP 8.3 or newer, with [Smart URL](https://github.com/didactika/moodle-mod_smarturl) `1.0.0-m503` or later installed first. Moodle 4.5 to 5.2 have a line of their own (`MOODLE_405_STABLE`) with the same features.
 
 **From a release:** download the release ZIP of this line (`-m503`), open **Site administration → Plugins → Install plugins**, upload the package and follow the prompts. Moodle places it in `public/mod/smarturl/metadata/type/identifier`.
 
@@ -44,7 +44,7 @@ The extension is enabled once installed, and has no settings. **Site administrat
 | Branch | Moodle | Directory | Release |
 |--------|--------|-----------|---------|
 | `main` | 5.3 | `public/mod/smarturl/metadata/type/identifier` | `X.Y.Z-m503` |
-| `MOODLE_405_STABLE` | 4.5 | `mod/smarturl/metadata/type/identifier` | `X.Y.Z-m405` |
+| `MOODLE_405_STABLE` | 4.5 to 5.2 | `mod/smarturl/metadata/type/identifier`, under `public/` from 5.1 | `X.Y.Z-m405` |
 
 A release is named after the delivery and the lowest Moodle version of the line, like the releases of Smart URL: install the one that matches your Moodle and your Smart URL. The release ZIP carries the English strings only; the other languages come from the Moodle language packs.
 
