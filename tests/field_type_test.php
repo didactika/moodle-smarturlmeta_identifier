@@ -21,6 +21,7 @@ use mod_smarturl\local\metadata\metadata_repository;
 use mod_smarturl\local\metadata\metadata_type_manager;
 use PHPUnit\Framework\Attributes\CoversClass;
 
+#[CoversClass(field_type::class)]
 /**
  * Tests the ISBN field type, alone and as Smart URL uses it.
  *
@@ -30,7 +31,6 @@ use PHPUnit\Framework\Attributes\CoversClass;
  * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  * @covers     \smarturlmeta_identifier\field_type
  */
-#[CoversClass(field_type::class)]
 final class field_type_test extends \advanced_testcase {
     /**
      * An ISBN-10 or ISBN-13 with a valid check digit is kept without spaces or hyphens, and with its X in capitals.
