@@ -1,0 +1,17 @@
+{
+  "name": "course-badge",
+  "session": {
+    "username": "idstudent",
+    "passwordEnv": "DOCS_PASSWORD"
+  },
+  "path": "/course/view.php?name=ID-LIB&lang={lang}",
+  "actions": [
+    {
+      "action": "waitForIdle"
+    }
+  ],
+  "hide": [
+    "[data-region=footer-container-popover]"
+  ],
+  "crop": "#section-1"
+}

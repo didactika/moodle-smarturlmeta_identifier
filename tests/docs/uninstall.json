@@ -1,0 +1,25 @@
+{
+  "name": "uninstall",
+  "session": {
+    "username": "idadmin",
+    "passwordEnv": "DOCS_PASSWORD"
+  },
+  "path": "/admin/plugins.php?lang={lang}",
+  "viewport": {
+    "width": 920,
+    "height": 800
+  },
+  "hide": [
+    "[data-region=footer-container-popover]"
+  ],
+  "crop": [
+    "tr.name-smarturlmeta_identifier td >> nth=0",
+    "tr.name-smarturlmeta_identifier a[href*=\"uninstall=\"]"
+  ],
+  "padding": 4,
+  "callouts": [
+    {
+      "selector": "tr.name-smarturlmeta_identifier a[href*=\"uninstall=\"]"
+    }
+  ]
+}

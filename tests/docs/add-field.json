@@ -1,0 +1,70 @@
+{
+  "name": "add-field",
+  "session": {
+    "username": "idadmin",
+    "passwordEnv": "DOCS_PASSWORD"
+  },
+  "path": "/mod/smarturl/admin.php?tab=fields&lang={lang}",
+  "viewport": {
+    "width": 1280,
+    "height": 1100
+  },
+  "actions": [
+    {
+      "action": "waitForIdle"
+    },
+    {
+      "action": "click",
+      "selector": "[data-action=add]"
+    },
+    {
+      "action": "waitFor",
+      "selector": ".modal.show input[name=name]"
+    },
+    {
+      "action": "fill",
+      "selector": ".modal.show input[name=name]",
+      "value": "ISBN"
+    },
+    {
+      "action": "fill",
+      "selector": ".modal.show input[name=shortname]",
+      "value": "isbn"
+    },
+    {
+      "action": "select",
+      "selector": ".modal.show select[name=categoryid]",
+      "value": "Bibliographic"
+    },
+    {
+      "action": "select",
+      "selector": ".modal.show select[name=datatype]",
+      "value": "ISBN"
+    },
+    {
+      "action": "waitForIdle"
+    }
+  ],
+  "hide": [
+    "[data-region=footer-container-popover]"
+  ],
+  "crop": ".modal.show .modal-content",
+  "callouts": [
+    {
+      "selector": ".modal.show input[name=name]",
+      "side": "left"
+    },
+    {
+      "selector": ".modal.show input[name=shortname]",
+      "side": "left"
+    },
+    {
+      "selector": ".modal.show select[name=categoryid]",
+      "side": "left"
+    },
+    {
+      "selector": ".modal.show select[name=datatype]",
+      "side": "left"
+    }
+  ]
+}

@@ -19,8 +19,8 @@ Bibliographic identifiers (**smarturlmeta_identifier**) is a metadata type exten
 
 ## Overview
 
-- **One more field type**: *ISBN* joins the types of a resource field (text, number, date...) in the configuration of Smart URL. The extension adds no field by itself: a manager creates the fields that use it.
-- **Checked when saved**: the check digit of an ISBN-10, which may end in X, or of an ISBN-13, which starts with 978 or 979, must match. Otherwise the form says *Enter a valid ISBN-10 or ISBN-13.*
+- **One more field type**: *ISBN* joins the types of a resource field (text, number, date...) in the configuration of Smart URL. The extension adds no field by itself: a site administrator creates the fields that use it.
+- **Checked when saved**: the check digit of an ISBN-10, which may end in X, or of an ISBN-13, which starts with 978 or 979, must match. Otherwise saving the activity stops with the error page *Invalid parameter value detected*, and what was written in the form is lost.
 - **One canonical form**: `978-0-306-40615-7` and `978 0 306 40615 7` are both saved as `9780306406157`, and a final `x` as `X`, so the same book is written the same way in every activity.
 
 ## Installation
