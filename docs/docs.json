@@ -1,0 +1,27 @@
+{
+  "kind": "plugin",
+  "slug": "smarturlmeta-identifier",
+  "title": {
+    "en": "Bibliographic identifiers",
+    "es": "Identificadores bibliográficos"
+  },
+  "summary": {
+    "en": "Add an ISBN field type to Smart URL that checks the check digit and saves every ISBN in one form.",
+    "es": "Añada a Smart URL un tipo de campo ISBN que comprueba el dígito de control y guarda cada ISBN de una sola forma."
+  },
+  "directory": {
+    "published": false,
+    "url": null
+  },
+  "standard": {
+    "actors": [
+      "teachers",
+      "administrators"
+    ],
+    "brand": "didactika",
+    "languages": [
+      "en",
+      "es"
+    ]
+  }
+}
